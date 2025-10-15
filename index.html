@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Let's draw</title>
+  <link rel="shortcut icon" href="#">
+  
+  <!-- Firebase UI CSS -->
+  <link type="text/css" rel="stylesheet" href="https://www.gstatic.com/firebasejs/ui/6.0.1/firebase-ui-auth.css" />
+  <link rel="stylesheet" type="text/css" href="style.css">
+  
+  <!-- Firebase Scripts -->
+  <script src="https://www.gstatic.com/firebasejs/10.0.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.0.0/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.0.0/firebase-analytics-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/ui/6.0.1/firebase-ui-auth.js"></script>
+</head>
+
+<body>
+  <!-- Authentication Container -->
+  <div id="auth-overlay">
+    <div id="auth-card">
+      <h1>Welcome to Shared Minds</h1>
+      <p>Sign in to start creating and sharing images</p>
+      <div id="firebaseui-auth-container"></div>
+      <div id="loader">Loading...</div>
+    </div>
+  </div>
+
+  <!-- User Profile (shown when logged in) -->
+  <div id="user-profile">
+    <div id="profile-info">
+      <img id="profile-image" src="./emptyProfile.png" alt="Profile" />
+      <!-- Removed user name display -->
+    </div>
+    <button id="signOut">Sign Out</button>
+  </div>
+
+  <!-- Pen Color Selection -->
+  <div id="pen-selector">
+    <div class="pen-option" data-color="#4285f4" data-name="Blue"></div>
+    <div class="pen-option" data-color="#ff4757" data-name="Red"></div>
+    <div class="pen-option" data-color="#2ed573" data-name="Green"></div>
+    <div class="pen-option" data-color="#ffa502" data-name="Orange"></div>
+    <div class="pen-option" data-color="#9c88ff" data-name="Purple"></div>
+  </div>
+
+  <!-- Instructions -->
+  <div id="instructions">
+    <p>Shift + Click to move your container around</p>
+  </div>
+
+  <script src="firebaseChat.js" type="module"></script>
+</body>
+</html>
